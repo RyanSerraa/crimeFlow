@@ -251,7 +251,7 @@ class Index:
             st.markdown(
                 """
                 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
-                <a href="http://161.35.61.141:3000/public/dashboard/95ac4087-b5b8-45af-9a87-668741ffa295" class="card" style="display: block; text-decoration: none;">
+                <a href="http://198.199.85.8:3000/dashboard/18-prisoes-decada" class="card" style="display: block; text-decoration: none;">
                     <div class="card-icon"><i class="fas fa-handcuffs card-icon"></i></div>
                     <h3>Prisões</h3>
                     <p>Visualize dados detalhados de prisões com análises temporais e geográficas</p>
@@ -263,7 +263,7 @@ class Index:
         with col2:
             st.markdown(
                 """
-                <a href="http://161.35.61.141:3000/public/dashboard/af56ff3c-24f0-409f-b3f1-5a6c2bf4dddc" class="card" style="display: block; text-decoration: none;">
+                <a href="http://198.199.85.8:3000/dashboard/24-crimes-decada" class="card" style="display: block; text-decoration: none;">
                     <div class="card-icon"><i class="fas fa-gavel card-icon"></i></div>
                     <h3>Crimes</h3>
                     <p>Análise completa de registros criminais com tendências e padrões</p>
@@ -275,7 +275,7 @@ class Index:
         with col3:
             st.markdown(
                 """
-                <a href="http://161.35.61.141:3000/public/dashboard/7c38c974-4ee2-43df-895c-d44bbd701ed9" class="card" style="display: block; text-decoration: none;">
+                <a href="http://198.199.85.8:3000/dashboard/15-encontros-fatais-decada" class="card" style="display: block; text-decoration: none;">
                     <div class="card-icon"><i class="fas fa-skull card-icon"></i></div>
                     <h3>Confrontos Fatais</h3>
                     <p>Casos sobre confrontos fatais e análises de circunstâncias</p>
@@ -287,7 +287,7 @@ class Index:
         with col4:
             st.markdown(
                 """
-                <a href="http://161.35.61.141:3000/public/dashboard/a81a61ba-5c63-4e3f-b6a0-e3efba33feae" class="card" style="display: block; text-decoration: none;">
+                <a href="http://198.199.85.8:3000/dashboard/7-mortes-policiais-decada" class="card" style="display: block; text-decoration: none;">
                     <div class="card-icon"><i class="fas fa-heart-broken card-icon"></i></div>
                     <h3>Óbitos Policiais</h3>
                     <p>Óbitos policiais registrados com análises de causas e prevenção</p>
@@ -299,7 +299,7 @@ class Index:
         with col5:
             st.markdown(
                 """
-                <a href="http://161.35.61.141:3000/public/dashboard/18d44459-68c1-4f5a-af24-0a05711bdc62" class="card" style="display: block; text-decoration: none;">
+                <a href="http://198.199.85.8:3000/dashboard/21-tiroteios-decada" class="card" style="display: block; text-decoration: none;">
                     <div class="card-icon"><i class="fas fa-crosshairs card-icon"></i></div>
                     <h3>Tiroteios</h3>
                     <p>Incidentes com arma de fogo e estatísticas de ocorrências</p>
