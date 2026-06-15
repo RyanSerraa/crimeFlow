@@ -317,8 +317,7 @@ class Index:
             with st.expander("Visualizar Schema", expanded=True):
                 with st.expander("🚔 Prisões (VPrisao)", expanded=False):
                     st.caption("Registros de prisões realizadas nos EUA.")
-                    st.markdown(
-                        """
+                    st.markdown("""
                     - 📅 **Data da prisão** → Quando o criminoso foi preso (Ex: 2015-09-11)
                     - ⚖️ **Nome do crime** → Ex: Roubo, Assalto, Homicídio
                     - 💊 **Droga** → Tipo de droga que o criminoso estava portando (Ex: Maconha, Cocaína, Crack)
@@ -328,14 +327,12 @@ class Index:
                     - 👤 **Tipo** → Sempre "CRIMINOSO"
                     - 🎂 **Faixa etária** → Ex: "18 - 24"
                     - 🗺️ **Localização** → Estado, Cidade, Latitude, Longitude
-                    """
-                    )
+                    """)
                     st.dataframe(exemplary_data["vPrisao"], width="stretch", height=100)
 
                 with st.expander("⚖️ Crimes (VCrime)", expanded=False):
                     st.caption("Informações gerais sobre crimes registrados.")
-                    st.markdown(
-                        """
+                    st.markdown("""
                     - 📅 **Data do crime** → Quando o criminoso cometeu o crime (Ex: 2015-09-11)
                     - ⚖️ **Nome do crime** → Ex: Roubo, Assalto, Homicídio
                     - 🔫 **Arma usada** → Arma que o criminoso estava portando (Exemplo: Motosserra, Revolver, Desconhecida)
@@ -344,23 +341,20 @@ class Index:
                     - 👤 **Tipo** → Sempre "CRIMINOSO"
                     - 🎂 **Faixa etária** → Ex: "18 - 24"
                     - 🗺️ **Localização** → Estado, Cidade, Latitude, Longitude
-                    """
-                    )
+                    """)
                     st.dataframe(exemplary_data["vCrime"], width="stretch", height=100)
 
                 with st.expander(
                     "👮 Mortes de Policiais (VMortePolicial)", expanded=False
                 ):
                     st.caption("Registros de mortes de policiais em serviço.")
-                    st.markdown(
-                        """
+                    st.markdown("""
                     - 📅 **Data da morte** → Quando o policial morreu (Ex: 2015-09-11)
                     - ⚰️ **Causa da morte** → Causa da morte dos policiais (Ex: Acidente, incêndio, esfaqueado, etc)
                     - 🏢 **Departamento policial**
                     - 👮 **Tipo** → Sempre "POLICIAL"
                     - 🗺️ **Localização** → Estado, Cidade, Latitude, Longitude
-                    """
-                    )
+                    """)
                     st.dataframe(
                         exemplary_data["vMortePolicial"],
                         width="stretch",
@@ -373,8 +367,7 @@ class Index:
                     st.caption(
                         "Casos em que uma pessoa morreu em confronto com a polícia."
                     )
-                    st.markdown(
-                        """
+                    st.markdown("""
                     - 📅 **Data da morte** → Quando a vítima morreu (Ex: 2015-09-11)
                     - ⚰️ **Causa da morte** → Causa da morte das vítimas (Ex: Acidente, incêndio, esfaqueado, etc)
                     - 🔫 **Arma usada** → Arma que a vítima estava portando (Exemplo: Motosserra, Revolver, Desconhecida)
@@ -387,8 +380,7 @@ class Index:
                     - 👤 **Tipo** → Sempre "VÍTIMA"
                     - 🎂 **Faixa etária** → Ex: "18 - 24"
                     - 🗺️ **Localização** → Estado, Cidade, Latitude, Longitude
-                    """
-                    )
+                    """)
                     st.dataframe(
                         exemplary_data["vConfrontoFatal"],
                         width="stretch",
@@ -399,8 +391,7 @@ class Index:
                     st.caption(
                         "Registros de tiroteios envolvendo policiais, criminosos e vítimas."
                     )
-                    st.markdown(
-                        """
+                    st.markdown("""
                     - 📅 **Data da morte** → Quando a vítima morreu (Ex: 2011-09-13)
                     - ⚰️ **Causa da morte** → Causa da morte das vítimas (Ex: Acidente, incêndio, esfaqueado, etc)
                     - 🔫 **Arma usada** → Arma que a vítima estava portando (Exemplo: Motosserra, Revolver, Desconhecida)
@@ -412,8 +403,7 @@ class Index:
                     - 👤 **Tipo** → Sempre "VÍTIMA"
                     - 🎂 **Faixa etária** → Ex: "18 - 24"
                     - 🗺️ **Localização** → Estado, Cidade, Latitude, Longitude
-                    """
-                    )
+                    """)
                     st.dataframe(
                         exemplary_data["vTiroteio"],
                         width="stretch",
@@ -505,7 +495,9 @@ class Index:
                                     st.session_state.clear()
 
                         except Exception as e:
-                            st.error(f"⚠️ Ocorreu um erro ao gerar a resposta: {str(e)}")
+                            st.error(
+                                f"⚠️ Ocorreu um erro ao gerar a resposta: {str(e)}"
+                            )
 
         # Rodapé
         st.markdown("---")

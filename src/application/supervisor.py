@@ -8,13 +8,11 @@ class Supervisor:
 
     def choose_chain(self, state: State, embeddings, db: DB):
         question = state.question.lower()
-        depts = db.execute_query(
-            f"""
+        depts = db.execute_query(f"""
             SELECT d.nome
             FROM ddepartamento d
             WHERE '{question}' ILIKE CONCAT('%', d.nome, '%') AND d.nome IS NOT NULL
-            """
-        )
+            """)
         hasFoundDept = depts != []
         contexto = embeddings.getContext(state.question, "supervisor", db)
         prompt = (
