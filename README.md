@@ -36,7 +36,7 @@ Além dos gráficos do **Metabase**, o sistema conta com **agents** baseados em 
 
 ```bash
 # Clonar o repositório
-git clone git@github.com:RyanSerraa/tcc.git
+git clone git@github.com:RyanSerraa/crimeFlow.git
 cd crimeflow
 
 make compose-up
